@@ -1,0 +1,8 @@
+console.log("To find the lenght of second word in a sentence")
+function lengthOfSecondWordInSentence()
+{
+    let word = "I Love India"
+    let wordSplit = word.split(" ")
+    console.log(word[1].length)
+
+}lengthOfSecondWordInSentence()
